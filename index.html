@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sydney Kristine Fit | Personal Training</title>
+<meta name="description" content="Personal training with Sydney, a qualified coach with 12 years of bodybuilding experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top">SYDNEY <b>KRISTINE</b> <span>FIT</span></a>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="links">
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#how">How it works</a>
+    <a href="#gallery">Gallery</a>
+    <a class="btn small" href="https://calendar.app.google/2HJBb7UBkqvFScKC9" target="_blank" rel="noopener">Book a consult</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Personal training &amp; physique coaching</p>
+    <h1>Build the body<br>you <em>train for</em></h1>
+    <p class="lead">Coaching from Sydney, a qualified personal trainer with 12 years under the bar as a bodybuilder. Real programs, honest feedback, no guesswork.</p>
+    <div class="actions">
+      <a class="btn" href="https://calendar.app.google/2HJBb7UBkqvFScKC9" target="_blank" rel="noopener">Book a free consult</a>
+      <a class="btn ghost" href="#programs">View programs</a>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div><b>12</b><span>Years of bodybuilding</span></div>
+  <div><b>1:1</b><span>Personalised coaching</span></div>
+  <div><b>All</b><span>Levels welcome</span></div>
+</div>
+
+<section id="about" class="wrap split">
+  <div class="photo tall">
+    <img src="img/about.jpg" alt="Athlete showing a defined upper back" loading="lazy">
+  </div>
+  <div>
+    <p class="eyebrow">Meet Sydney, your coach</p>
+    <h2>12 years of iron.<br>One focus: <em>you.</em></h2>
+    <p>I'm Sydney, a qualified personal trainer and I've spent the last 12 years training as a bodybuilder. I know what it takes to add muscle, drop body fat and stay consistent when motivation runs out.</p>
+    <p>Whether you've never touched a barbell or you're preparing to step on stage, your plan is built around your body, your schedule and your goal.</p>
+    <ul class="ticks">
+      <li>Technique first, so you lift safely and progress longer</li>
+      <li>Programs that evolve as you get stronger</li>
+      <li>Nutrition guidance you can actually live with</li>
+    </ul>
+  </div>
+</section>
+
+<section id="programs" class="band">
+  <div class="wrap">
+    <p class="eyebrow">Programs</p>
+    <h2>Pick your <em>path</em></h2>
+    <div class="cards">
+      <article>
+        <img src="img/program-1on1.jpg" alt="Trainer coaching a client through push-ups" loading="lazy">
+        <div><h3>1-on-1 Training</h3><p>In-person sessions with hands-on form coaching and a plan made for you.</p></div>
+      </article>
+      <article>
+        <img src="img/program-prep.jpg" alt="Athlete's back muscles during a pull-up" loading="lazy">
+        <div><h3>Physique &amp; Contest Prep</h3><p>Hypertrophy blocks, peaking and posing support, drawn from years of bodybuilding.</p></div>
+      </article>
+      <article>
+        <img src="img/program-online.jpg" alt="Woman training abs in a gym" loading="lazy">
+        <div><h3>Online Coaching</h3><p>Custom programming, weekly check-ins and video form reviews, wherever you train.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="wrap">
+  <p class="eyebrow">How it works</p>
+  <h2>Three steps to <em>start</em></h2>
+  <ol class="steps">
+    <li><h3>Free consult</h3><p>We talk through your goals, training history and any injuries.</p></li>
+    <li><h3>Your plan</h3><p>You get a training program and nutrition targets that fit your life.</p></li>
+    <li><h3>Train &amp; adjust</h3><p>We track progress and change the plan as your body changes.</p></li>
+  </ol>
+</section>
+
+<section id="gallery" class="gallery" aria-label="Training photos">
+  <img src="img/gallery-1.jpg" alt="Dumbbell rack in a gym" loading="lazy">
+  <img src="img/gallery-2.jpg" alt="Woman overhead pressing a barbell" loading="lazy">
+  <img src="img/gallery-3.jpg" alt="Lifter setting up for a deadlift" loading="lazy">
+  <img src="img/gallery-4.jpg" alt="Woman with a barbell across her shoulders" loading="lazy">
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Get started</p>
+      <h2>Ready to <em>work?</em></h2>
+      <p>Tell me where you are and where you want to be. Your first consult is free.</p>
+      <a class="btn book" href="https://calendar.app.google/2HJBb7UBkqvFScKC9" target="_blank" rel="noopener">Pick a time on my calendar</a>
+      <p class="direct">Prefer to write? Send the form, or email me directly: <a href="mailto:sydney@sydneykristinefit.com" id="emailLink">sydney@sydneykristinefit.com</a></p>
+    </div>
+    <form id="form">
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Program
+        <select name="program">
+          <option>1-on-1 Training</option>
+          <option>Physique &amp; Contest Prep</option>
+          <option>Online Coaching</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+      <label>Your goal<textarea name="goal" rows="4"></textarea></label>
+      <button class="btn" type="submit">Send request</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a class="logo" href="#top">SYDNEY <b>KRISTINE</b> <span>FIT</span></a>
+  <p>&copy; <span id="year"></span> Sydney Kristine Fit</p>
+</footer>
+
+<script>
+  const TRAINER_EMAIL = "sydney@sydneykristinefit.com";
+
+  const btn = document.querySelector(".menu-btn");
+  const links = document.getElementById("links");
+  const setMenu = open => { links.classList.toggle("open", open); btn.setAttribute("aria-expanded", open); };
+  btn.addEventListener("click", () => setMenu(!links.classList.contains("open")));
+  links.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+  const emailLink = document.getElementById("emailLink");
+  emailLink.href = "mailto:" + TRAINER_EMAIL;
+  emailLink.textContent = TRAINER_EMAIL;
+
+  // No server needed: opens the visitor's email app with the request filled in.
+  document.getElementById("form").addEventListener("submit", e => {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    const body = `Name: ${d.get("name")}\nEmail: ${d.get("email")}\nProgram: ${d.get("program")}\n\nGoal:\n${d.get("goal")}`;
+    location.href = `mailto:${TRAINER_EMAIL}?subject=${encodeURIComponent("Consult request")}&body=${encodeURIComponent(body)}`;
+  });
+</script>
+</body>
+</html>
